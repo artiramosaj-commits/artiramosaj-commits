@@ -1,19 +1,17 @@
 # Arti Ramosaj
 
-Third-year Software Engineering student at AAB College, interested in building useful software and exploring applied AI.
+I’m a third-year Software Engineering student at AAB College. I use AI-assisted tools to explore ideas and build practical software, including systems and automations. I’m still learning the technologies I use, so I try to be clear about what each project does and what I’ve tested.
 
-I work with TypeScript, JavaScript, Python, Java, PHP and SQL. My projects include web applications, desktop software, data-backed prototypes and algorithm-focused experiments.
+## Projects
 
-## Selected projects
+- [MoonBar](https://github.com/artiramosaj-commits/moonbar) — a live website for a lounge bar in Pejë.
+- [KruYa System Monitor](https://github.com/artiramosaj-commits/kruya-system-monitor) — an Early Access desktop system monitor built with Tauri, Rust, React, and TypeScript.
+- [Connect](https://github.com/artiramosaj-commits/connect-chat-platform) — an experimental chat app with a React client and a Spring Boot API. It has an optional Gemini response path.
+- [POLYFORM](https://github.com/artiramosaj-commits/polyform-voronoi-puzzle) — an early browser puzzle about polygon geometry and connected paths.
+- [Prishtina Traffic Intelligence](https://github.com/artiramosaj-commits/prishtina-traffic-intelligence) — an early prototype for matching voluntary GPS samples to a local road network.
 
-- [Prishtina Traffic Intelligence](https://github.com/artiramosaj-commits/prishtina-traffic-intelligence) — a local prototype combining FastAPI map matching, a PostGIS road graph and foreground-only Expo collection.
-- [KruYa System Monitor](https://github.com/artiramosaj-commits/kruya-system-monitor) — a Tauri 2 desktop monitor with Rust system collection and a React/TypeScript interface. Its trend summaries use deterministic heuristics.
-- [POLYFORM](https://github.com/artiramosaj-commits/polyform-voronoi-puzzle) — a browser strategy puzzle built around Voronoi geometry, graph-based gameplay and a deterministic campaign.
-- [Connect](https://github.com/artiramosaj-commits/connect-chat-platform) — a React/TypeScript and Spring Boot community-chat prototype with an optional Gemini API path.
-- [MoonBar](https://github.com/artiramosaj-commits/moonbar) — a responsive Next.js and TypeScript website for a local venue.
+## Tools I’ve used
 
-## Technologies
+TypeScript, JavaScript, Python, Java, PHP, SQL, HTML, CSS, React, Next.js, Electron, Tauri, Rust, Spring Boot, FastAPI, PostgreSQL, and PostGIS.
 
-TypeScript · JavaScript · Python · Java · PHP · SQL · React · Next.js · Tauri · Rust · Spring Boot · FastAPI · PostgreSQL/PostGIS
-
-I’m interested in software architecture, APIs, databases, desktop development, geospatial systems and practical AI integrations. Project READMEs document current limitations and verification status.
+I’ve used these across coursework and personal projects. My experience varies by tool, and I’m still learning.
